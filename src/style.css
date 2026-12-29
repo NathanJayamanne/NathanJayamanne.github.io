@@ -961,3 +961,160 @@ h2 span {
         transition: none !important;
     }
 }
+
+/* Industry case study panels */
+.industry-case-study {
+    margin-top: 20px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--surface);
+}
+
+.industry-case-study summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 16px;
+    color: var(--accent);
+    font-weight: 650;
+    font-size: 13px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.industry-case-study summary::-webkit-details-marker {
+    display: none;
+}
+
+.industry-case-study summary:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+.case-study-toggle::after {
+    content: '+';
+    font-size: 20px;
+    line-height: 1;
+}
+
+.industry-case-study[open] .case-study-toggle::after {
+    content: '−';
+}
+
+.case-study-content {
+    padding: 20px;
+    border-top: 1px solid var(--line);
+    min-width: 0;
+}
+
+.case-study-content h3 {
+    margin: 0 0 12px;
+    font-size: 25px;
+}
+
+.case-study-content h4 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    color: var(--accent);
+    font-weight: 650;
+}
+
+.case-workflow {
+    padding: 15px;
+    border: 1px solid var(--line);
+    background: #122130;
+    border-radius: 6px;
+    margin: 22px 0;
+}
+
+.case-workflow-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.case-workflow-steps li {
+    position: relative;
+    min-width: 0;
+    text-align: center;
+    display: grid;
+    place-items: center;
+    border: 1px solid #507383;
+    background: #203748;
+    border-radius: 5px;
+    padding: 10px 5px;
+    font-size: 12px;
+}
+
+.case-workflow-steps li:not(:last-child)::after {
+    content: '→';
+    position: absolute;
+    left: calc(100% + 3px);
+    color: var(--accent);
+}
+
+.case-workflow p {
+    font-size: 12px !important;
+    margin-bottom: 0 !important;
+}
+
+.case-study-section {
+    margin-top: 20px;
+}
+
+.case-study-section ul {
+    padding-left: 19px;
+    list-style: disc;
+}
+
+.case-study-section li {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.case-study-section li::marker {
+    color: var(--accent);
+}
+
+.case-study-outcome {
+    margin-top: 25px;
+    padding: 16px;
+    border-left: 3px solid var(--accent);
+    background: #1a303b;
+    border-radius: 0 6px 6px 0;
+}
+
+.case-study-outcome p {
+    margin-bottom: 0 !important;
+}
+
+.case-study-note {
+    font-size: 12px !important;
+    margin-bottom: 0 !important;
+}
+
+@media (max-width: 700px) {
+    .case-study-content {
+        padding: 15px;
+    }
+
+    .case-study-content h3 {
+        font-size: 22px;
+    }
+
+    .case-workflow-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .case-workflow-steps li:not(:last-child)::after {
+        content: '↓';
+        top: calc(100% + 0px);
+        left: calc(50% - 4px);
+    }
+}

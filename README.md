@@ -47,3 +47,12 @@ Push the project to the main branch of NathanJayamanne.github.io. In repository 
 ## Content
 
 The diagrams for software projects describe their architecture and are not application screenshots. EcoQuest images are examples of our original team Figma prototype. The industry experience descriptions are high-level summaries; no confidential company materials or source code are included. A public-safe, corrected resume can be added later.
+
+## Industry case studies
+
+The following high-level write-ups complement the university project repositories:
+
+- [AI-powered customer support platform](docs/industry/ai-customer-support.md)
+- [GPU-accelerated radio astronomy imaging](docs/industry/radio-astronomy.md)
+
+The case studies are based on placement presentations. They do not contain proprietary source code, internal screenshots, raw research data, customer information or unsupported performance metrics. The same summaries are available in the website's Industry experience section.

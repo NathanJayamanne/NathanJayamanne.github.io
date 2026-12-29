@@ -1,3 +1,5 @@
+import { industryCaseStudies } from '../data/industryCaseStudies';
+import IndustryCaseStudy from './IndustryCaseStudy';
 import TagList from './TagList';
 
 export default function Experience() {
@@ -16,39 +18,23 @@ export default function Experience() {
                         AI-powered customer support.
                     </p>
                 </div>
+
                 <div className="experience-list">
-                    <article className="experience-row">
-                        <div className="experience-date">
-                            Nov 2025 – Feb 2026<span>Perth, WA</span>
-                        </div>
-                        <div>
-                            <h3>Software Research Assistant</h3>
-                            <p className="employer">Curtin Institute of Radio Astronomy</p>
-                            <p>
-                                Worked on GPU acceleration for radio astronomy imaging using C++ and
-                                ROCm HIP on Pawsey's Setonix supercomputer, including visibility
-                                gridding, FFT processing and statistical anomaly detection.
-                            </p>
-                            <TagList tags={['C++', 'ROCm HIP', 'Python', 'HPC']} />
-                        </div>
-                    </article>
-                    <article className="experience-row">
-                        <div className="experience-date">
-                            Apr 2025 – Nov 2025<span>Perth, WA</span>
-                        </div>
-                        <div>
-                            <h3>Software Programmer</h3>
-                            <p className="employer">R and R Consulting</p>
-                            <p>
-                                Worked on an AI-powered customer support platform covering chatbot
-                                responses, ticket escalation, knowledge base management and an admin
-                                analytics dashboard.
-                            </p>
-                            <TagList
-                                tags={['Full-stack development', 'AI applications', 'REST APIs']}
-                            />
-                        </div>
-                    </article>
+                    {industryCaseStudies.map((study) => (
+                        <article className="experience-row" key={study.id}>
+                            <div className="experience-date">
+                                {study.dates}
+                                <span>{study.location}</span>
+                            </div>
+                            <div>
+                                <h3>{study.role}</h3>
+                                <p className="employer">{study.employer}</p>
+                                <p>{study.summary}</p>
+                                <TagList tags={study.tags} />
+                                <IndustryCaseStudy study={study} />
+                            </div>
+                        </article>
+                    ))}
                 </div>
             </div>
         </section>
