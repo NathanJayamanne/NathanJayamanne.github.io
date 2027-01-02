@@ -2,6 +2,39 @@ import type { Project } from '../data/projects';
 
 // The diagrams describe the coursework architecture, not a live application.
 export default function ProjectDiagram({ type }: { type: Project['type'] }) {
+
+
+
+    if (type === 'service')
+        return (
+            <div className="project-art bank-art">
+                <div className="diagram-label">
+                    SERVICE DESK ARCHITECTURE
+                </div>
+                <div className="bank-flow">
+                    <div className="system-box">
+                        <span className="diagram-icon">▤</span>
+                        Employee Portal
+                        <small>Support requests</small>
+                    </div>
+                    <b>→</b>
+                    <div className="system-box">
+                        <span className="diagram-icon">⌘</span>
+                        FastAPI
+                        <small>Retrieval & workflows</small>
+                    </div>
+                    <b>→</b>
+                    <div className="system-box">
+                        <span className="diagram-icon">▱</span>
+                        SQLite
+                        <small>Tickets & approvals</small>
+                    </div>
+                </div>
+                <div className="diagram-foot">
+                    Python · REST API · Knowledge retrieval
+                </div>
+            </div>
+        );
     if (type === 'eco')
         return (
             <div

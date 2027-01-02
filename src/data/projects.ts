@@ -5,12 +5,29 @@ export type Project = {
     repo: string;
     description: string;
     tags: string[];
-    type: 'p2p' | 'bank' | 'chat' | 'eco';
+    type: 'service' | 'p2p' | 'bank' | 'chat' | 'eco';
     detail: string;
     metric: string;
     metricLabel: string;
 };
 export const projects: Project[] = [
+
+
+
+    {
+        title: 'AI-Powered IT Service Desk & Workflow Automation',
+        year: 2027,
+        category: 'AI & business automation',
+        repo: 'ai-it-service-desk',
+        description:
+            'An IT support platform featuring knowledge-base retrieval, support ticket escalation, employee access requests and approval workflows.',
+        tags: ['Python', 'FastAPI', 'SQLite', 'REST API', 'Azure AI'],
+        type: 'service',
+        detail:
+            'A personal project with three user roles, 12 knowledge-base articles, audit logging, automated tests and configurable integrations for Azure OpenAI, Microsoft Entra ID, SharePoint, Power Apps and Power Automate. Microsoft cloud deployment is pending.',
+        metric: '17',
+        metricLabel: 'automated test cases',
+    },
     {
         title: 'Peer-to-Peer Distributed Computing',
         year: 2025,
