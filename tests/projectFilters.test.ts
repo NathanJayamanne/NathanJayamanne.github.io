@@ -3,10 +3,16 @@ import assert from 'node:assert/strict';
 import { projects } from '../src/data/projects.ts';
 import { getProjectsByCategory } from '../src/utils/projectFilters.ts';
 
-test('All returns the four projects in their original order', () => {
+test('All returns the five projects in their original order', () => {
     const result = getProjectsByCategory(projects, 'All');
-    assert.equal(result.length, 4);
+    assert.equal(result.length, 5);
     assert.deepEqual(result, projects);
+});
+
+test('AI and business automation returns the IT service desk project', () => {
+    const result = getProjectsByCategory(projects, 'AI & business automation');
+    assert.equal(result.length, 1);
+    assert.equal(result[0].repo, 'ai-it-service-desk');
 });
 
 test('Distributed systems returns the two matching projects', () => {
