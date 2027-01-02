@@ -20,13 +20,13 @@ export const projects: Project[] = [
         category: 'AI & business automation',
         repo: 'ai-it-service-desk',
         description:
-            'An IT support platform featuring knowledge-base retrieval, support ticket escalation, employee access requests and approval workflows.',
-        tags: ['Python', 'FastAPI', 'SQLite', 'REST API', 'Azure AI'],
+            'An AI-powered IT support platform integrating Azure OpenAI GPT-4.1-mini, knowledge-base retrieval, ticket escalation and employee access approval workflows.',
+        tags: ['Python', 'FastAPI', 'Azure OpenAI', 'Microsoft Foundry', 'Azure DevOps', 'SharePoint', 'SQLite', 'REST API'],
         type: 'service',
         detail:
-            'A personal project with three user roles, 12 knowledge-base articles, audit logging, automated tests and configurable integrations for Azure OpenAI, Microsoft Entra ID, SharePoint, Power Apps and Power Automate. Microsoft cloud deployment is pending.',
-        metric: '17',
-        metricLabel: 'automated test cases',
+            'An independent project featuring three demonstration user roles, 12 knowledge-base articles, audit logging and human escalation. GPT-4.1-mini was deployed through Microsoft Foundry and verified in the application. Azure DevOps CI passed all 17 automated tests and 20 curated knowledge retrieval cases. Knowledge articles were imported into SharePoint-backed Microsoft Lists. Live Graph synchronisation, Entra ID and Power Platform integrations remain pending.',
+        metric: '17/17',
+        metricLabel: 'automated tests passed',
     },
     {
         title: 'Peer-to-Peer Distributed Computing',

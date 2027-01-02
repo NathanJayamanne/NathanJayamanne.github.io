@@ -1,6 +1,6 @@
 import type { Project } from '../data/projects';
 
-// The diagrams describe the coursework architecture, not a live application.
+// The diagrams describe the architecture of coursework and independent portfolio projects.
 export default function ProjectDiagram({ type }: { type: Project['type'] }) {
 
 
@@ -21,7 +21,7 @@ export default function ProjectDiagram({ type }: { type: Project['type'] }) {
                     <div className="system-box">
                         <span className="diagram-icon">⌘</span>
                         FastAPI
-                        <small>Retrieval & workflows</small>
+                        <small>Retrieval & Azure AI</small>
                     </div>
                     <b>→</b>
                     <div className="system-box">
@@ -31,7 +31,7 @@ export default function ProjectDiagram({ type }: { type: Project['type'] }) {
                     </div>
                 </div>
                 <div className="diagram-foot">
-                    Python · REST API · Knowledge retrieval
+                    GPT-4.1-mini · Azure DevOps · Lists CSV import
                 </div>
             </div>
         );

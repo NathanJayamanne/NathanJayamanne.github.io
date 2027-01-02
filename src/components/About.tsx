@@ -18,12 +18,14 @@ export default function About() {
                     </p>
                     <p>
                         My university and industry experience has given me the opportunity to work
-                        across desktop and web applications, distributed systems, AI and GPU
+                        across desktop and web applications, distributed systems, AI, cloud services and GPU
                         computing. I enjoy understanding how software works underneath the
-                        interface, as well as how people actually use it.
+                        interface, as well as how people actually use it. My recent independent work
+                        includes Azure OpenAI integration, IT service desk automation,
+                        SharePoint knowledge management and Azure DevOps pipelines.
                     </p>
                     <p>
-                        I'm interested in graduate and junior software engineering opportunities
+                        I'm interested in graduate and junior opportunities in software engineering, AI and business automation
                         where I can continue learning and contribute to practical projects.
                     </p>
                     <div className="education">
